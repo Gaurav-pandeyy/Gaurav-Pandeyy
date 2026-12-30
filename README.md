@@ -1,6 +1,6 @@
 # Hi, I’m Gaurav Pandey
 
-<a href="https://fdegauravpandey.vercel.app/"><img align="right" width="42%" src="desk.gif" alt="Gaurav coding at sunset in Mumbai. Open the interactive portfolio."></a>
+<a href="https://fdegauravpandey.vercel.app/"><img align="right" width="42%" src="desk.gif" alt="Open Gaurav’s portfolio — pixel animation of Gaurav coding and sipping coffee at sunset."></a>
 
 **Forward Deployed Engineer · Applied AI**  
 Mumbai, India
